@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://raghava.net"><img src="https://github.com/imraghava.png?size=320" width="150" alt="Raghava Mahankali" /></a>
+  <a href="https://raghava.net"><img src="https://github.com/imraghava.png?size=320" width="150" alt="Raghava M" /></a>
 </p>
 
 <p align="center">
