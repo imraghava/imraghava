@@ -126,3 +126,66 @@ I'm **Raghava**, an **AI Engineer, Lead Full Stack .NET Developer and Azure Solu
 <p align="left">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,py,fastapi,react,angular,vue,ts,js,html,css,tailwind,bootstrap&perline=13" alt="Languages and frameworks" /><br/>
   <img src="https://skillicons.dev/icons?i=azure,docker,kubernetes,githubactions,jenkins,git,visualstudio,vscode,cassandra&perline=13" alt="Cloud and tools" />
+</p>
+
+**🗄️ Data & architecture**
+
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Azure SQL](https://img.shields.io/badge/Azure%20SQL-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Cosmos DB](https://img.shields.io/badge/Cosmos%20DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AKS](https://img.shields.io/badge/AKS-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-613F75?style=for-the-badge)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-7D82BB?style=for-the-badge)
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
+![WCAG / 508](https://img.shields.io/badge/WCAG%20%2F%20Section%20508-EF798A?style=for-the-badge)
+
+<!-- ============ CERTS & EDUCATION ============ -->
+## 🏅 Certifications & education
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <b>Certifications</b><br/><br/>
+      <img src="https://img.shields.io/badge/Microsoft-AZ--204%20Azure%20Developer-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-204" /><br/>
+      <img src="https://img.shields.io/badge/Microsoft-AZ--900%20Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="AZ-900" /><br/>
+      <img src="https://img.shields.io/badge/Harness-CI%20Developer-00ADE4?style=for-the-badge&logo=harness&logoColor=white" alt="Harness CI" />
+    </td>
+    <td valign="top" width="50%">
+      <b>Education</b><br/><br/>
+      🎓 <b>Ph.D.</b> (pursuing)<br/>
+      🎓 <b>M.S.</b> Computer Science<br/>
+      🎓 <b>B.Tech</b>
+    </td>
+  </tr>
+</table>
+
+<!-- ============ GITHUB ANALYTICS ============ -->
+## 📊 GitHub analytics
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=imraghava&hide_border=true&border_radius=14&background=1A1025&ring=EF798A&fire=EF798A&currStreakNum=FFF8E7&sideNums=FFF8E7&currStreakLabel=EF798A&sideLabels=E5C3D1&dates=7D82BB" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imraghava&layout=compact&langs_count=8&hide_border=true&border_radius=14&bg_color=1A1025&title_color=EF798A&text_color=E5C3D1" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=imraghava&bg_color=1A1025&color=E5C3D1&line=EF798A&point=FFF8E7&area=true&area_color=7D82BB&hide_border=true&radius=14" alt="Contribution graph" />
+</p>
+
+<!-- ============ CTA ============ -->
+<div align="center">
+
+## 🤝 Let's build something extraordinary
+
+I'm available for **AI Engineering, Cloud Architecture, Enterprise Software, Technical Leadership, Consulting and Speaking**.
+If you're building ambitious products or intelligent systems that should move the needle, let's talk.
+
+<a href="mailto:imraghava@gmail.com"><img src="https://img.shields.io/badge/Let's%20Connect%20→-EF798A?style=for-the-badge&logoColor=white" height="40" alt="Let's connect" /></a>
+&nbsp;
+<a href="https://raghava.net"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-613F75?style=for-the-badge&logo=googlechrome&logoColor=white" height="40" alt="Portfolio" /></a>
+
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:EF798A,50:7D82BB,100:613F75" width="100%" alt="" />
+</p>
