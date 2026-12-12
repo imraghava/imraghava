@@ -31,7 +31,7 @@
 <!-- ============ ABOUT ============ -->
 ## ✦ Transforming ideas into intelligent enterprise solutions
 
-<img align="right" width="300" src="https://github-readme-stats.vercel.app/api?username=imraghava&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=14&bg_color=1A1025&title_color=EF798A&text_color=E5C3D1&icon_color=7D82BB&ring_color=EF798A" alt="GitHub stats" />
+<img align="right" width="300" src="https://github-readme-stats.vercel.app/api?username=imraghava&show_icons=true&hide_border=true&border_radius=14&bg_color=1A1025&title_color=EF798A&text_color=E5C3D1&icon_color=7D82BB&ring_color=EF798A&cache_seconds=86400" alt="GitHub stats" />
 
 I'm **Raghava**, an **AI Engineer, Lead Full Stack .NET Developer and Azure Solution Architect** with **12+ years** of designing enterprise-scale software for **government agencies and Fortune 500 organizations**.
 
