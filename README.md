@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:613F75,50:7D82BB,100:EF798A&text=Raghava%20Mahankali&fontColor=FFF8E7&fontSize=56&fontAlignY=36&desc=Building%20Enterprise%20AI%20%E2%80%A2%20Cloud-Native%20Apps%20%E2%80%A2%20Intelligent%20Automation&descSize=17&descAlignY=58&animation=fadeIn" alt="Raghava Mahankali" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:613F75,50:7D82BB,100:EF798A&text=Raghava%20Mahankali&fontColor=FFF8E7&fontSize=56&fontAlignY=36&desc=Building%20Enterprise%20AI%20%E2%80%A2%20Cloud-Native%20Apps%20%E2%80%A2%20Intelligent%20Automation&descSize=17&descAlignY=58&animation=fadeIn" alt="Raghava M" width="100%" />
 </p>
 
 <p align="center">
